@@ -4,17 +4,11 @@
 
 I’m passionate about building practical, real-world projects and continuously learning modern technologies. I enjoy developing full-stack applications, AI-powered tools, and innovative solutions while constantly improving my problem-solving and development skills.
 
-# About Me:
+# 💫 About Me:
 
 I’m a Computer Science student passionate about **software development, AI, and building practical applications**.
 
-* 🎓 Computer Science Student
-* 💻 Interested in **Full-Stack Development & AI/ML**
-* 🛠️ Experienced in developing **AI-based applications**
-* 🚀 Building projects to solve **real-world problems**
-* 📚 Continuously learning **modern technologies and development practices**
-* 📍 India
-
+🎓 Computer Science Student<br>💻 Interested in Full-Stack Development & AI/ML<br>🛠️ Experienced in developing AI-based applications<br>🚀 Building projects to solve real-world problems<br>📚 Continuously learning modern technologies and development practices<br>📍 India
 
 # 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniruddha-sain) [![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/SainAniruddha) [![email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aniruddhasain315@gmail.com) 

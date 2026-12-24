@@ -43,6 +43,6 @@ I’m a Computer Science student passionate about **software development, AI, an
 ![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://github-stats-extended.vercel.app/api?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Aniruddhasain7&theme=highcontrast&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-stats-extended.vercel.app/api/top-langs/?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false&layout=compact)

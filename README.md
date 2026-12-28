@@ -64,3 +64,11 @@ I’m a Computer Science student passionate about **software development, AI, an
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
 
 </div>
+
+# 📈 Contribution Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aniruddhasain7&bg_color=000000&color=ffffff&line=00e5ff&point=00e5ff&area=true&area_color=00e5ff&hide_border=true&radius=8&custom_title=Contribution%20Activity%20Graph" width="100%" alt="GitHub Contribution Activity Graph"/>
+
+</div>

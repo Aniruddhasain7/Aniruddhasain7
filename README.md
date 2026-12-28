@@ -65,7 +65,7 @@ I’m a Computer Science student passionate about **software development, AI, an
 
 </div>
 
-# 📈 Contribution Activity Graph
+# 📈 Contribution Activity Graph:
 
 <div align="center">
 

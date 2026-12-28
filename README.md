@@ -11,10 +11,19 @@ I’m a Computer Science student passionate about **software development, AI, an
 🎓 Computer Science Student<br>💻 Interested in Full-Stack Development & AI/ML<br>🛠️ Experienced in developing AI-based applications<br>🚀 Building projects to solve real-world problems<br>📚 Continuously learning modern technologies and development practices<br>📍 India
 
 # 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniruddha-sain) [![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/SainAniruddha) [![email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aniruddhasain315@gmail.com) 
 
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniruddha-sain)
+[![X](https://img.shields.io/badge/Twitter-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/SainAniruddha)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aniruddhasain315@gmail.com)
+
+</div>
 
 # 💻 Tech Stack:
+
+<div align="center">
+
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -42,7 +51,16 @@ I’m a Computer Science student passionate about **software development, AI, an
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+</div>
+
 # 📊 GitHub Stats:
-![](https://github-stats-extended.vercel.app/api?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Aniruddhasain7&theme=highcontrast&hide_border=true)<br/>
-![](https://github-stats-extended.vercel.app/api/top-langs/?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false" />
+<br/>
+<img src="https://streak-stats.demolab.com/?user=Aniruddhasain7&theme=highcontrast&hide_border=true" />
+<br/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aniruddhasain7&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
+
+</div>
